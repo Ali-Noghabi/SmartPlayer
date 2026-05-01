@@ -1,0 +1,38 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+dist/
+build/
+
+# Go
+*.test
+*.out
+coverage*.out
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# Wails
+frontend/node_modules/
+frontend/dist/
+wailsjs/
+
+# Database (local only)
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# Secrets / config overrides
+*.env
+config.local.json
